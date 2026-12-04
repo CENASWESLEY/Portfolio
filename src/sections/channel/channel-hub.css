@@ -1,0 +1,363 @@
+.channel-hub {
+  --channel-border: #e5e5e5;
+  --channel-control-border: #dedede;
+  --channel-cover-background: #f6f6f6;
+  width: 100%;
+  max-width: 1920px;
+  font-family: var(--font-urbanist);
+  color: var(--text-black);
+}
+
+.channel-hub [hidden] {
+  display: none !important;
+}
+
+.channel-hub .channel-content-body-cover {
+  width: 100%;
+}
+
+.channel-hub-header,
+.channel-hub-toolbar,
+.channel-tiktok-panel {
+  width: min(1600px, calc(100% - 4rem));
+  margin-inline: auto;
+}
+
+.channel-hub-header {
+  padding-block: 3rem 2rem;
+  text-align: center;
+}
+
+.channel-hub-header .channel-hub-eyebrow {
+  color: var(--text-orange);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.channel-hub-header h2 {
+  margin-block: 0.75rem;
+  color: var(--text-black);
+  font-size: 3rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.channel-hub-header > [data-channel-description],
+.channel-gallery-heading span,
+.channel-gallery-empty {
+  color: var(--text-gray);
+  line-height: 1.6;
+}
+
+.channel-hub-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  border-block: 1px solid var(--channel-border);
+  padding-block: 1rem;
+}
+
+.channel-platform-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.channel-platform-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 48px;
+  border: 1px solid var(--channel-border);
+  border-radius: 8px;
+  padding: 0.6rem 1.25rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--text-black);
+  cursor: pointer;
+}
+
+.channel-platform-tabs button[aria-selected="true"] {
+  background: var(--text-black);
+  border-color: var(--text-black);
+  color: var(--text-white);
+}
+
+.channel-platform-tabs button:hover {
+  border-color: var(--text-orange);
+}
+
+.channel-platform-tabs img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.channel-youtube-icon {
+  display: inline-block;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 14px;
+  background: #ff0000;
+  mask: url("../../../assets/first-section/header/MySocial/youtube.svg") center / contain no-repeat;
+}
+
+.channel-platform-symbol {
+  font-size: 1.6rem;
+  line-height: 1;
+  text-shadow:
+    -1px -1px #25f4ee,
+    1px 1px #fe2c55;
+}
+
+.channel-account-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.channel-account-label select {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 0.65rem;
+  border: 1px solid var(--channel-control-border);
+  border-radius: 8px;
+  background: var(--bg-main-color-white);
+  color: var(--text-black);
+  font: inherit;
+}
+
+.channel-profile-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 48px;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--channel-control-border);
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.channel-profile-link:hover {
+  border-color: var(--text-orange);
+  color: var(--text-orange);
+}
+
+.channel-hub :is(button, select, a, [role="tabpanel"]):focus-visible {
+  outline: 2px solid var(--text-orange);
+  outline-offset: 4px;
+}
+
+.channel-gallery-heading {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--channel-border);
+  margin-bottom: 1.5rem;
+}
+
+.channel-gallery-heading h3 {
+  font-size: 1.5rem;
+}
+
+.channel-cover-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.channel-cover-gallery figure {
+  min-width: 0;
+}
+
+.channel-gallery-section {
+  margin-top: 2rem;
+}
+
+.channel-hub .channel-content-end {
+  margin-top: 3rem;
+}
+
+.channel-cover-gallery img,
+.channel-cover-placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--channel-border);
+  background: var(--channel-cover-background);
+}
+
+.channel-cover-gallery figcaption {
+  margin-top: 0.75rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.channel-gallery-empty {
+  text-align: center;
+  padding-block: 1.5rem;
+}
+
+/* Keep the existing YouTube content inside the new responsive panel. */
+.channel-hub .channel-platform-panel {
+  min-width: 0;
+}
+
+.channel-hub .channel-content-body-box-details-title,
+.channel-hub .channel-content-body-albums,
+.channel-hub .channel-content-body-main,
+.channel-hub .channel-content-body-albums-list-title-group,
+.channel-hub .channel-content-body-albums-list-cover {
+  width: min(1600px, calc(100% - 4rem));
+  margin-inline: auto;
+}
+
+.channel-hub .channel-content-body-box-details-title-text,
+.channel-hub .channel-content-body-box-details-title-description,
+.channel-hub .channel-content-body-albums-list,
+.channel-hub .channel-content-body-albums-list-cover-group,
+.channel-hub .channel-content-body-albums-list-line,
+.channel-hub .channel-content-body-albums-list-line2 {
+  width: 100%;
+  min-width: 0;
+}
+
+.channel-hub .channel-content-body-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 2rem;
+}
+
+.channel-hub .channel-content-body-video,
+.channel-hub .channel-content-body-playlist,
+.channel-hub .channel-content-body-box-details-titlegame,
+.channel-hub .channel-content-body-box-details-title-descriptiongame {
+  width: 100%;
+  min-width: 0;
+}
+
+.channel-hub .channel-content-body-video iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.channel-hub .channel-content-body-play {
+  width: calc(100% - 2rem);
+}
+
+.channel-hub .channel-content-body-play p {
+  min-width: 0;
+}
+
+.channel-hub .channel-content-body-play-gradient-top,
+.channel-hub .channel-content-body-play-gradient-bottom {
+  width: 100%;
+  pointer-events: none;
+}
+
+.channel-hub .channel-content-body-albums-list-title-group {
+  gap: 2rem;
+}
+
+.channel-hub .channel-content-body-albums-list-cover-img {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 100%;
+}
+
+@media (max-width: 1099px) {
+  .channel-cover-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .channel-hub .channel-content-body-main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .channel-hub .channel-content-body-box-details-title-text p {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .channel-hub-header,
+  .channel-hub-toolbar,
+  .channel-tiktok-panel,
+  .channel-hub .channel-content-body-box-details-title,
+  .channel-hub .channel-content-body-albums,
+  .channel-hub .channel-content-body-main,
+  .channel-hub .channel-content-body-albums-list-title-group,
+  .channel-hub .channel-content-body-albums-list-cover {
+    width: calc(100% - 2rem);
+  }
+
+  .channel-hub .channel-content-body-cover {
+    height: 180px;
+  }
+
+  .channel-hub-header h2 {
+    font-size: 2rem;
+  }
+
+  .channel-hub-toolbar {
+    gap: 0.5rem;
+  }
+
+  .channel-platform-tabs {
+    flex: 0 0 auto;
+    gap: 0.35rem;
+  }
+
+  .channel-platform-tabs button {
+    padding: 0.5rem;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+  }
+
+  .channel-account-label {
+    flex: 1;
+  }
+
+  .channel-account-label > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .channel-account-label select {
+    width: 100%;
+    font-size: 0.75rem;
+    padding-inline: 0.35rem;
+  }
+
+  .channel-cover-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .channel-hub .channel-content-body-box-details-title-text p {
+    font-size: 1.65rem;
+  }
+
+  .channel-hub .channel-content-body-box-details-subtitle-left,
+  .channel-hub .channel-content-body-box-details-subtitle-right {
+    width: 24px;
+  }
+}
