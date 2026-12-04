@@ -10,6 +10,10 @@ const videoMap = {
   "channel-content-body-play6": "https://www.youtube.com/embed/A_D5Z6g1ft8?si=hSM7fZ9F6sVJrwXx",
 };
 
+/**
+ * Enable mouse dragging within the existing YouTube playlist.
+ * @returns {void}
+ */
 export const initChannelDragList = () => {
   const playGroup = getElement(".channel-content-body-play-group");
   if (!playGroup) return;
@@ -41,12 +45,21 @@ export const initChannelDragList = () => {
   });
 };
 
+/**
+ * Connect playlist items to the shared player and select the initial video.
+ * @returns {void}
+ */
 export const initVideoPlayer = () => {
   const videoFrame = document.getElementById("channel-content-body-video");
-  const playButtons = getElements("[id^=channel-content-body-play]");
+  const playButtons = getElements(".channel-content-body-play[id]");
 
   if (!videoFrame || playButtons.length === 0) return;
 
+  /**
+   * Match playlist thumbnail styling to the selected video.
+   * @param {Element} activeButton - Selected playlist item.
+   * @returns {void}
+   */
   const highlightButton = (activeButton) => {
     playButtons.forEach((button) => {
       const image = button.querySelector("img");
@@ -83,6 +96,10 @@ export const initVideoPlayer = () => {
   });
 };
 
+/**
+ * Initialize the five YouTube game-album carousels.
+ * @returns {void}
+ */
 export const initChannelSwipers = () => {
   ["wukong", "sekiro", "onepiece", "dragonball", "naruto"].forEach((albumId) => {
     createGallerySwiper({
@@ -90,6 +107,11 @@ export const initChannelSwipers = () => {
       nextButton: `#arrow-right-${albumId}`,
       previousButton: `#arrow-left-${albumId}`,
       slidesPerView: 5,
+      breakpoints: {
+        0: { slidesPerView: 2 },
+        641: { slidesPerView: 3 },
+        1100: { slidesPerView: 5 },
+      },
     });
   });
 };

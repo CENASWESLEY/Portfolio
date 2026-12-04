@@ -259,25 +259,20 @@
 .channel-content-body-albums-list-cover-icon img {
   width: 12px;
 }
-.channel-content-body-albums-list-cover-img {
-}
 .channel-content-body-albums-list-cover-wrapper {
-  width: 1470px !important;
+  width: 100%;
 }
 .channel-content-body-albums-list-cover-slide {
-  margin: 0 !important;
-  width: 280px !important;
   height: 100%;
 }
 .channel-content-body-albums-list-cover-wrapper {
   display: flex;
-  gap: 1rem;
   transition: transform 0.3s ease-in-out;
   scroll-behavior: smooth;
   cursor: pointer;
 }
 .channel-content-body-albums-list-cover-img img {
-  width: 280px;
+  width: 100%;
   height: 100%;
   object-fit: cover;
 }

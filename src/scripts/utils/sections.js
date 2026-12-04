@@ -1,5 +1,11 @@
 import { getElements } from "./dom.js";
 
+/**
+ * Populate the shell's local HTML slots before feature initializers query them.
+ * Sources are repository-owned partials, never user-provided HTML.
+ * @returns {Promise<void>} Resolves once every section has been inserted.
+ * @throws {Error} When a section cannot be fetched.
+ */
 export const loadSectionModules = async () => {
   const modules = getElements("[data-src]");
 

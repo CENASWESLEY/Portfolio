@@ -1,3 +1,19 @@
+/**
+ * @typedef {Object} ExperienceCompany
+ * @property {string} id - Stable company identifier used by panels.
+ * @property {string} shortName - Company abbreviation.
+ * @property {string} companyName - Full company name.
+ * @property {string} role - Job title.
+ * @property {string} period - Employment dates.
+ * @property {string} year - Compact year label.
+ * @property {string} employmentType - Employment arrangement.
+ * @property {string} summary - Brief work summary.
+ * @property {string} accentColor - Company brand accent.
+ * @property {string} logo - Local logo URL.
+ * @property {string} source - Trusted local HTML partial URL.
+ */
+
+/** @type {ExperienceCompany[]} */
 export const professionalExperienceCompanies = [
   {
     id: "seagate",

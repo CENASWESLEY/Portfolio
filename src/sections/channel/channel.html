@@ -1,607 +1,629 @@
 <section>
   <div class="channel" id="channel-body">
-    <div class="channel-content">
+    <div class="channel-content channel-hub">
       <div class="channel-content-body">
         <div class="channel-content-body-cover" data-aos="fade-up">
           <img src="./assets/seventh-section/cover/Cover.png" alt="" />
         </div>
-        <div class="channel-content-body-title">
-          <div class="channel-content-body-box-details-title flex-center">
-            <div class="channel-content-body-box-details-subtitle flex-center" data-aos="fade-up">
-              <div class="channel-content-body-box-details-subtitle-left"></div>
-              <div class="about-content-body-details-minititle-box flex-center">
-                <img
-                  src="./assets/first-section/header/Icons/Cenas.png"
-                  style="width: 25px"
-                  alt=""
-                />
-                <p class="font-outfit semi-bold uppercase">YouTube Channel</p>
-              </div>
-              <div class="channel-content-body-box-details-subtitle-right"></div>
-            </div>
-            <div
-              class="channel-content-body-box-details-title-text"
-              data-aos="fade-up"
-              data-aos-duration="600"
+        <header class="channel-hub-header">
+          <p class="channel-hub-eyebrow">Content &amp; Channels</p>
+          <h2 data-channel-name>Cenaswesley</h2>
+          <p data-channel-description>Story-driven gaming and Thai voice acting.</p>
+          <a
+            class="channel-profile-link"
+            href="https://www.youtube.com/@Cenaswesley"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-channel-profile
+          >
+            <span data-channel-link-label>Visit YouTube</span><span aria-hidden="true">↗</span>
+          </a>
+        </header>
+        <div class="channel-hub-toolbar">
+          <div class="channel-platform-tabs" role="tablist" aria-label="Content platform">
+            <button
+              type="button"
+              id="channel-tab-youtube"
+              role="tab"
+              aria-selected="true"
+              aria-controls="channel-panel-youtube"
+              data-channel-platform="youtube"
             >
-              <p class="font-urbanist bold font-size-60">
-                <span class="text-orange">The Ultimate Game Caster Channel </span><br /><span
-                  class=""
-                  >Powerful Voice Acting for Every Game Story</span
-                >
-              </p>
-            </div>
-            <div class="channel-content-body-box-details-title-description" data-aos="fade-up">
-              <p class="font-urbanist semi-bold font-size-14 text-gray">
-                Welcome to my channel, where gaming and voice acting collide to create an immersive
-                experience like no other. As a game caster, I aim to bring every character, story,
-                and moment to life through the power of voice acting, transforming your favorite
-                games into something even more engaging and exciting. From epic battles to heartfelt
-                moments, each stream is designed to not just show the gameplay but also to immerse
-                you in the world of the game through sound, emotion, and personality. Whether you're
-                here to enjoy the gameplay or listen to creative voice performances, this is the
-                place where gaming truly comes to life
-              </p>
+              <span class="channel-youtube-icon" aria-hidden="true"></span>YouTube
+            </button>
+            <button
+              type="button"
+              id="channel-tab-tiktok"
+              role="tab"
+              aria-selected="false"
+              aria-controls="channel-panel-tiktok"
+              tabindex="-1"
+              data-channel-platform="tiktok"
+            >
+              <span class="channel-platform-symbol" aria-hidden="true">♪</span>TikTok
+            </button>
+          </div>
+          <label class="channel-account-label" for="channel-account"
+            ><span>Account</span>
+            <select id="channel-account" data-channel-account></select>
+          </label>
+        </div>
+        <div
+          id="channel-panel-youtube"
+          class="channel-platform-panel"
+          role="tabpanel"
+          aria-labelledby="channel-tab-youtube"
+          tabindex="0"
+        >
+          <div class="channel-content-body-title">
+            <div class="channel-content-body-box-details-title flex-center">
+              <div class="channel-content-body-box-details-subtitle flex-center" data-aos="fade-up">
+                <div class="channel-content-body-box-details-subtitle-left"></div>
+                <div class="about-content-body-details-minititle-box flex-center">
+                  <img
+                    src="./assets/first-section/header/Icons/Cenas.png"
+                    style="width: 25px"
+                    alt=""
+                  />
+                  <p class="font-outfit semi-bold uppercase">YouTube Channel</p>
+                </div>
+                <div class="channel-content-body-box-details-subtitle-right"></div>
+              </div>
+              <div
+                class="channel-content-body-box-details-title-text"
+                data-aos="fade-up"
+                data-aos-duration="600"
+              >
+                <p class="font-urbanist bold font-size-60">
+                  <span class="text-orange">The Ultimate Game Caster Channel </span><br /><span
+                    class=""
+                    >Powerful Voice Acting for Every Game Story</span
+                  >
+                </p>
+              </div>
+              <div class="channel-content-body-box-details-title-description" data-aos="fade-up">
+                <p class="font-urbanist semi-bold font-size-14 text-gray">
+                  Welcome to my channel, where gaming and voice acting collide to create an
+                  immersive experience like no other. As a game caster, I aim to bring every
+                  character, story, and moment to life through the power of voice acting,
+                  transforming your favorite games into something even more engaging and exciting.
+                  From epic battles to heartfelt moments, each stream is designed to not just show
+                  the gameplay but also to immerse you in the world of the game through sound,
+                  emotion, and personality. Whether you're here to enjoy the gameplay or listen to
+                  creative voice performances, this is the place where gaming truly comes to life
+                </p>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="channel-content-body-albums flex-center">
-          <div class="channel-content-body-albums-list">
-            <div class="channel-content-body-main flex-center">
-              <div class="channel-content-body-video flex-center" data-aos="fade-right">
-                <iframe
-                  id="channel-content-body-video"
-                  width="1206"
-                  height="678"
-                  src="https://www.youtube.com/embed/7kKCCyCM4YY"
-                  title="มาเป็นซุนหงอคงกันน บอสตัวแรกก็เป็นน้องหมีโปงลางเลยแหะ[พากย์ไทยจัดเต็ม] - Black Myth: Wukong | Ep.1"
-                  frameborder="0"
-                  allow="
-                    accelerometer;
-                    autoplay;
-                    clipboard-write;
-                    encrypted-media;
-                    gyroscope;
-                    picture-in-picture;
-                    web-share;
-                  "
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen
-                ></iframe>
-              </div>
-
-              <div class="channel-content-body-playlist flex-center" data-aos="fade-left">
-                <!--
-                                                <div class="channel-content-body-playlist-head">
-                                                    <p class="font-outfit medium font-size-16 text-black">Video Recommended</p>
-                                                </div>
-                                            -->
-                <div class="channel-content-body-play-gradient-top"></div>
-                <div class="channel-content-body-play-group flex grid">
-                  <div class="channel-content-body-play flex" id="channel-content-body-play1">
-                    <img
-                      src="./assets/seventh-section/albums/Wukong/Ep.1.png"
-                      alt=""
-                      id="channel-content-body-imgplay1"
-                    />
-                    <p class="font-urbanist medium font-size-14">
-                      มาเป็นซุนหงอคงกันน บอสตัวแรกก็เป็นน้องหมีโปงลางเลยแหะ[พากย์ไทยจัดเต็ม] - Black
-                      Myth: Wukong | Ep.1
-                    </p>
-                  </div>
-
-                  <div class="channel-content-body-play flex" id="channel-content-body-play2">
-                    <img
-                      src="./assets/seventh-section/albums/Sekiro/Ep.1.png"
-                      alt=""
-                      id="channel-content-body-imgplay1"
-                    />
-                    <p class="font-urbanist medium font-size-14">
-                      ลืมตาตื่น สุดยอดนินจาแห่งอาชินะ! [พากย์จัดเต็ม] - SEKIRO : Shadow die twice |
-                      Ep.1 ยักษาเนตรโลหิต
-                    </p>
-                  </div>
-
-                  <div class="channel-content-body-play flex" id="channel-content-body-play3">
-                    <img
-                      src="./assets/seventh-section/albums/Onepiece/Ep.6.png"
-                      alt=""
-                      id="channel-content-body-imgplay2"
-                    />
-                    <p class="font-urbanist medium font-size-14">
-                      ประจัญบาน ศึกสุดยิ่งใหญ่กับ 4จักรพรรดิ์ - One Piece Pirate Warriors 4 | Ep.6
-                      ภาควาโนะคุนิ(ออริจินอล)
-                    </p>
-                  </div>
-
-                  <div class="channel-content-body-play flex" id="channel-content-body-play4">
-                    <img
-                      src="./assets/seventh-section/albums/Onepiece/Ep.5.png"
-                      alt=""
-                      id="channel-content-body-imgplay3"
-                    />
-                    <p class="font-urbanist medium font-size-14">
-                      การต่อสู้ของโจรสลัดค่าหัวพันล้าน - One Piece Pirate Warriors 4 | Ep.5
-                      ภาคโฮลเค้ก
-                    </p>
-                  </div>
-
-                  <div class="channel-content-body-play flex" id="channel-content-body-play5">
-                    <img
-                      src="./assets/seventh-section/albums/Dragonball/Ep.17.png"
-                      alt=""
-                      id="channel-content-body-imgplay4"
-                    />
-                    <p class="font-urbanist medium font-size-14">
-                      [DRAGON BALL Z: KAKAROT] The Final Story Mode "บอลเกงกิ"
-                      สุดแกร่งถล่มจอมมารบูให้สิ้นซาก!
-                    </p>
-                  </div>
-
-                  <div class="channel-content-body-play flex" id="channel-content-body-play6">
-                    <img
-                      src="./assets/seventh-section/albums/Naruto/Ep.9.png"
-                      alt=""
-                      id="channel-content-body-imgplay5"
-                    />
-                    <p class="font-urbanist medium font-size-14">
-                      [NARUTO SHIPPUDEN : Ultimate Ninja STORM 4] The Final Story Mode
-                      ปิดตำนานวายุสลาตัน
-                    </p>
-                  </div>
-                  <div class="channel-content-body-play flex" id="channel-content-body-play7">
-                    <img
-                      src="./assets/seventh-section/albums/Naruto/Ep.8.png"
-                      alt=""
-                      id="channel-content-body-imgplay6"
-                    />
-                    <p class="font-urbanist medium font-size-14">
-                      [ NARUTO SHIPPUDEN : Ultimate Ninja STORM 4 ] Story Mode Ep.8 ปิดผนึกคางูยะ
-                      ดาราสวรรค์ระเบิดพิภพ!
-                    </p>
-                  </div>
+          <div class="channel-content-body-albums flex-center">
+            <div class="channel-content-body-albums-list">
+              <div class="channel-content-body-main flex-center">
+                <div class="channel-content-body-video flex-center" data-aos="fade-right">
+                  <iframe
+                    id="channel-content-body-video"
+                    width="1206"
+                    height="678"
+                    src="https://www.youtube.com/embed/7kKCCyCM4YY"
+                    title="มาเป็นซุนหงอคงกันน บอสตัวแรกก็เป็นน้องหมีโปงลางเลยแหะ[พากย์ไทยจัดเต็ม] - Black Myth: Wukong | Ep.1"
+                    frameborder="0"
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                      web-share;
+                    "
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
                 </div>
-                <div class="channel-content-body-play-gradient-bottom"></div>
-              </div>
-            </div>
 
-            <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
-              <div class="channel-content-body-albums-list-line"></div>
-              <div class="channel-content-body-albums-list-title-group flex">
-                <div class="channel-content-body-box-details-titlegame">
-                  <p class="font-urbanist bold font-size-40">Black Myth: Wukong</p>
-                  <p class="font-urbanist bold font-size-32 text-orange">
-                    The New Series Adventure
-                  </p>
-                </div>
-                <div class="channel-content-body-box-details-title-descriptiongame">
-                  <p class="font-urbanist semi-bold font-size-14 text-gray">
-                    In Black Myth: Wukong, your journey is packed with brutal boss fights and
-                    punishing battles that will push your skills to the absolute limit. But fear
-                    not, Destined One! Our voice acting brings a perfect touch of wit, humor, and
-                    lively banter to the chaos—turning every grueling clash into a colorful,
-                    laugh-filled spectacle. It's not just about surviving the myth; it's about
-                    enjoying every hilarious beat along the way!
-                  </p>
-                </div>
-              </div>
-              <div class="channel-content-body-albums-list-cover-group">
-                <div class="channel-content-body-albums-list-cover flex-center">
-                  <!-- Previous slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-left-wukong"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
-                  </div>
-                  <!-- Swiper Container -->
-                  <div
-                    class="swiper channel-content-body-albums-list-cover-img flex-center"
-                    id="channel-content-body-albums-list-cover-img-wukong"
-                  >
-                    <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Wukong/Ep.1.png"
-                          alt="Episode 1"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Wukong/Ep.2.png"
-                          alt="Episode 2"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Wukong/Ep.3.png"
-                          alt="Episode 3"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Wukong/Ep.4.png"
-                          alt="Episode 4"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Wukong/Ep.5.png"
-                          alt="Episode 5"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Wukong/Ep.6.png"
-                          alt="Episode 6"
-                        />
-                      </div>
+                <div class="channel-content-body-playlist flex-center" data-aos="fade-left">
+                  <div class="channel-content-body-play-gradient-top"></div>
+                  <div class="channel-content-body-play-group flex grid">
+                    <div class="channel-content-body-play flex" id="channel-content-body-play1">
+                      <img src="./assets/seventh-section/albums/Wukong/Ep.1.png" alt="" />
+                      <p class="font-urbanist medium font-size-14">
+                        มาเป็นซุนหงอคงกันน บอสตัวแรกก็เป็นน้องหมีโปงลางเลยแหะ[พากย์ไทยจัดเต็ม] -
+                        Black Myth: Wukong | Ep.1
+                      </p>
+                    </div>
+
+                    <div class="channel-content-body-play flex" id="channel-content-body-play2">
+                      <img src="./assets/seventh-section/albums/Sekiro/Ep.1.png" alt="" />
+                      <p class="font-urbanist medium font-size-14">
+                        ลืมตาตื่น สุดยอดนินจาแห่งอาชินะ! [พากย์จัดเต็ม] - SEKIRO : Shadow die twice
+                        | Ep.1 ยักษาเนตรโลหิต
+                      </p>
+                    </div>
+
+                    <div class="channel-content-body-play flex" id="channel-content-body-play3">
+                      <img src="./assets/seventh-section/albums/Onepiece/Ep.6.png" alt="" />
+                      <p class="font-urbanist medium font-size-14">
+                        ประจัญบาน ศึกสุดยิ่งใหญ่กับ 4จักรพรรดิ์ - One Piece Pirate Warriors 4 | Ep.6
+                        ภาควาโนะคุนิ(ออริจินอล)
+                      </p>
+                    </div>
+
+                    <div class="channel-content-body-play flex" id="channel-content-body-play4">
+                      <img src="./assets/seventh-section/albums/Onepiece/Ep.5.png" alt="" />
+                      <p class="font-urbanist medium font-size-14">
+                        การต่อสู้ของโจรสลัดค่าหัวพันล้าน - One Piece Pirate Warriors 4 | Ep.5
+                        ภาคโฮลเค้ก
+                      </p>
+                    </div>
+
+                    <div class="channel-content-body-play flex" id="channel-content-body-play5">
+                      <img src="./assets/seventh-section/albums/Dragonball/Ep.17.png" alt="" />
+                      <p class="font-urbanist medium font-size-14">
+                        [DRAGON BALL Z: KAKAROT] The Final Story Mode "บอลเกงกิ"
+                        สุดแกร่งถล่มจอมมารบูให้สิ้นซาก!
+                      </p>
+                    </div>
+
+                    <div class="channel-content-body-play flex" id="channel-content-body-play6">
+                      <img src="./assets/seventh-section/albums/Naruto/Ep.9.png" alt="" />
+                      <p class="font-urbanist medium font-size-14">
+                        [NARUTO SHIPPUDEN : Ultimate Ninja STORM 4] The Final Story Mode
+                        ปิดตำนานวายุสลาตัน
+                      </p>
+                    </div>
+                    <div class="channel-content-body-play flex" id="channel-content-body-play7">
+                      <img src="./assets/seventh-section/albums/Naruto/Ep.8.png" alt="" />
+                      <p class="font-urbanist medium font-size-14">
+                        [ NARUTO SHIPPUDEN : Ultimate Ninja STORM 4 ] Story Mode Ep.8 ปิดผนึกคางูยะ
+                        ดาราสวรรค์ระเบิดพิภพ!
+                      </p>
                     </div>
                   </div>
-                  <!-- Next slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-right-wukong"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
-                  </div>
+                  <div class="channel-content-body-play-gradient-bottom"></div>
                 </div>
               </div>
-            </div>
 
-            <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
-              <div class="channel-content-body-albums-list-line"></div>
-              <div class="channel-content-body-albums-list-title-group flex">
-                <div class="channel-content-body-box-details-titlegame">
-                  <p class="font-urbanist bold font-size-40">SEKIRO : Shadow Die Twice</p>
-                  <p class="font-urbanist bold font-size-32 text-orange">The First Soulslike</p>
-                </div>
-                <div class="channel-content-body-box-details-title-descriptiongame">
-                  <p class="font-urbanist semi-bold font-size-14 text-gray">
-                    In Sekiro: Shadows Die Twice, you'll face challenging battles that test your
-                    skills to the limit. But don't worry! Our voice acting adds a touch of humor and
-                    fun to every fight, making this game not just about defeating enemies but also
-                    full of color and laughs at every turn!
-                  </p>
-                </div>
-              </div>
-              <div class="channel-content-body-albums-list-cover-group">
-                <div class="channel-content-body-albums-list-cover flex-center">
-                  <!-- Previous slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-left-sekiro"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
+              <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
+                <div class="channel-content-body-albums-list-line"></div>
+                <div class="channel-content-body-albums-list-title-group flex">
+                  <div class="channel-content-body-box-details-titlegame">
+                    <p class="font-urbanist bold font-size-40">Black Myth: Wukong</p>
+                    <p class="font-urbanist bold font-size-32 text-orange">
+                      The New Series Adventure
+                    </p>
                   </div>
-                  <!-- Swiper Container -->
-                  <div
-                    class="swiper channel-content-body-albums-list-cover-img flex-center"
-                    id="channel-content-body-albums-list-cover-img-sekiro"
-                  >
-                    <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.1.png"
-                          alt="Episode 1"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.2.png"
-                          alt="Episode 2"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.3.png"
-                          alt="Episode 3"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.4.png"
-                          alt="Episode 4"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.5.png"
-                          alt="Episode 5"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.6.png"
-                          alt="Episode 6"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.7.png"
-                          alt="Episode 7"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.8.png"
-                          alt="Episode 8"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Sekiro/Ep.9.png"
-                          alt="Episode 9"
-                        />
+                  <div class="channel-content-body-box-details-title-descriptiongame">
+                    <p class="font-urbanist semi-bold font-size-14 text-gray">
+                      In Black Myth: Wukong, your journey is packed with brutal boss fights and
+                      punishing battles that will push your skills to the absolute limit. But fear
+                      not, Destined One! Our voice acting brings a perfect touch of wit, humor, and
+                      lively banter to the chaos—turning every grueling clash into a colorful,
+                      laugh-filled spectacle. It's not just about surviving the myth; it's about
+                      enjoying every hilarious beat along the way!
+                    </p>
+                  </div>
+                </div>
+                <div class="channel-content-body-albums-list-cover-group">
+                  <div class="channel-content-body-albums-list-cover flex-center">
+                    <!-- Previous slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-left-wukong"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
+                    </div>
+                    <!-- Swiper Container -->
+                    <div
+                      class="swiper channel-content-body-albums-list-cover-img flex-center"
+                      id="channel-content-body-albums-list-cover-img-wukong"
+                    >
+                      <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Wukong/Ep.1.png"
+                            alt="Episode 1"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Wukong/Ep.2.png"
+                            alt="Episode 2"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Wukong/Ep.3.png"
+                            alt="Episode 3"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Wukong/Ep.4.png"
+                            alt="Episode 4"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Wukong/Ep.5.png"
+                            alt="Episode 5"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Wukong/Ep.6.png"
+                            alt="Episode 6"
+                          />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <!-- Next slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-right-sekiro"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
-              <div class="channel-content-body-albums-list-line"></div>
-              <div class="channel-content-body-albums-list-title-group flex">
-                <div class="channel-content-body-box-details-titlegame">
-                  <p class="font-urbanist bold font-size-40">One Piece Pirate Warriors 4</p>
-                  <p class="font-urbanist bold font-size-32 text-orange">The Most Popular Series</p>
-                </div>
-                <div class="channel-content-body-box-details-title-descriptiongame">
-                  <p class="font-urbanist semi-bold font-size-14 text-gray">
-                    In One Piece: Pirate Warriors 4, you'll embark on an epic journey through the
-                    iconic storyline of the Straw Hat crew. Prepare for intense battles and gripping
-                    moments that will keep you on the edge of your seat. But don’t worry! My voice
-                    acting adds a perfect mix of drama and humor—serious during the story’s
-                    emotional highs and hilariously over-the-top during the chaotic fights. Get
-                    ready for an adventure that's as exciting as it is entertaining!
-                  </p>
-                </div>
-              </div>
-              <div class="channel-content-body-albums-list-cover-group">
-                <div class="channel-content-body-albums-list-cover flex-center">
-                  <!-- Previous slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-left-onepiece"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
-                  </div>
-                  <!-- Swiper Container -->
-                  <div
-                    class="swiper channel-content-body-albums-list-cover-img flex-center"
-                    id="channel-content-body-albums-list-cover-img-onepiece"
-                  >
-                    <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Onepiece/Ep.1.png"
-                          alt="Episode 1"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Onepiece/Ep.2.png"
-                          alt="Episode 2"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Onepiece/Ep.3.png"
-                          alt="Episode 3"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Onepiece/Ep.4.png"
-                          alt="Episode 4"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Onepiece/Ep.5.png"
-                          alt="Episode 5"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Onepiece/Ep.6.png"
-                          alt="Episode 6"
-                        />
-                      </div>
+                    <!-- Next slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-right-wukong"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
                     </div>
                   </div>
-                  <!-- Next slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-right-onepiece"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
-                  </div>
                 </div>
               </div>
-            </div>
 
-            <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
-              <div class="channel-content-body-albums-list-line"></div>
-              <div class="channel-content-body-albums-list-title-group flex">
-                <div class="channel-content-body-box-details-titlegame">
-                  <p class="font-urbanist bold font-size-40">Dragon Ball Z: Kakarot</p>
-                  <p class="font-urbanist bold font-size-32 text-orange">
-                    The Largest Episode Series
-                  </p>
-                </div>
-                <div class="channel-content-body-box-details-title-descriptiongame">
-                  <p class="font-urbanist semi-bold font-size-14 text-gray">
-                    In Dragon Ball Z: Kakarot, get ready to relive the legendary journey of Goku and
-                    his friends in a way you've never experienced before! I'll be bringing the story
-                    to life with live voice acting, staying true to the epic moments and emotional
-                    twists that make Dragon Ball Z unforgettable. And when it’s time for battle,
-                    I’ll spice things up with some humor to keep the fights entertaining and fresh.
-                    Let’s power up and dive into this Saiyan adventure together!
-                  </p>
-                </div>
-              </div>
-              <div class="channel-content-body-albums-list-cover-group">
-                <div class="channel-content-body-albums-list-cover flex-center">
-                  <!-- Previous slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-left-dragonball"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
+              <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
+                <div class="channel-content-body-albums-list-line"></div>
+                <div class="channel-content-body-albums-list-title-group flex">
+                  <div class="channel-content-body-box-details-titlegame">
+                    <p class="font-urbanist bold font-size-40">SEKIRO : Shadow Die Twice</p>
+                    <p class="font-urbanist bold font-size-32 text-orange">The First Soulslike</p>
                   </div>
-                  <!-- Swiper Container -->
-                  <div
-                    class="swiper channel-content-body-albums-list-cover-img flex-center"
-                    id="channel-content-body-albums-list-cover-img-dragonball"
-                  >
-                    <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.1.png"
-                          alt="Episode 1"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.2.png"
-                          alt="Episode 2"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.3.png"
-                          alt="Episode 3"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.4.png"
-                          alt="Episode 4"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.5.png"
-                          alt="Episode 5"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.6.png"
-                          alt="Episode 6"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.7.png"
-                          alt="Episode 7"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.8.png"
-                          alt="Episode 8"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.9.png"
-                          alt="Episode 9"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.10.png"
-                          alt="Episode 10"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.11.png"
-                          alt="Episode 11"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.12.png"
-                          alt="Episode 12"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.13.png"
-                          alt="Episode 13"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.14.png"
-                          alt="Episode 14"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.15.png"
-                          alt="Episode 15"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.16.png"
-                          alt="Episode 16"
-                        />
-                      </div>
-                      <div class="swiper-slide channel-content-body-albums-list-cover-slide">
-                        <img
-                          src="./assets/seventh-section/albums/Dragonball/Ep.17.png"
-                          alt="Episode 17"
-                        />
+                  <div class="channel-content-body-box-details-title-descriptiongame">
+                    <p class="font-urbanist semi-bold font-size-14 text-gray">
+                      In Sekiro: Shadows Die Twice, you'll face challenging battles that test your
+                      skills to the limit. But don't worry! Our voice acting adds a touch of humor
+                      and fun to every fight, making this game not just about defeating enemies but
+                      also full of color and laughs at every turn!
+                    </p>
+                  </div>
+                </div>
+                <div class="channel-content-body-albums-list-cover-group">
+                  <div class="channel-content-body-albums-list-cover flex-center">
+                    <!-- Previous slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-left-sekiro"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
+                    </div>
+                    <!-- Swiper Container -->
+                    <div
+                      class="swiper channel-content-body-albums-list-cover-img flex-center"
+                      id="channel-content-body-albums-list-cover-img-sekiro"
+                    >
+                      <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.1.png"
+                            alt="Episode 1"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.2.png"
+                            alt="Episode 2"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.3.png"
+                            alt="Episode 3"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.4.png"
+                            alt="Episode 4"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.5.png"
+                            alt="Episode 5"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.6.png"
+                            alt="Episode 6"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.7.png"
+                            alt="Episode 7"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.8.png"
+                            alt="Episode 8"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Sekiro/Ep.9.png"
+                            alt="Episode 9"
+                          />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <!-- Next slide button -->
-                  <div
-                    class="channel-content-body-albums-list-cover-icon pointer"
-                    id="arrow-right-dragonball"
-                  >
-                    <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
+                    <!-- Next slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-right-sekiro"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
 
-            <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
-              <div class="channel-content-body-albums-list-line"></div>
-              <div class="channel-content-body-albums-list-title-group flex">
-                <div class="channel-content-body-box-details-titlegame">
-                  <p class="font-urbanist bold font-size-40">NARUTO: Ultimate Ninja STORM 4</p>
-                  <p class="font-urbanist bold font-size-32 text-orange">The First Series</p>
+              <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
+                <div class="channel-content-body-albums-list-line"></div>
+                <div class="channel-content-body-albums-list-title-group flex">
+                  <div class="channel-content-body-box-details-titlegame">
+                    <p class="font-urbanist bold font-size-40">One Piece Pirate Warriors 4</p>
+                    <p class="font-urbanist bold font-size-32 text-orange">
+                      The Most Popular Series
+                    </p>
+                  </div>
+                  <div class="channel-content-body-box-details-title-descriptiongame">
+                    <p class="font-urbanist semi-bold font-size-14 text-gray">
+                      In One Piece: Pirate Warriors 4, you'll embark on an epic journey through the
+                      iconic storyline of the Straw Hat crew. Prepare for intense battles and
+                      gripping moments that will keep you on the edge of your seat. But don’t worry!
+                      My voice acting adds a perfect mix of drama and humor—serious during the
+                      story’s emotional highs and hilariously over-the-top during the chaotic
+                      fights. Get ready for an adventure that's as exciting as it is entertaining!
+                    </p>
+                  </div>
                 </div>
-                <div class="channel-content-body-box-details-title-descriptiongame">
-                  <p class="font-urbanist semi-bold font-size-14 text-gray">
-                    In Naruto Shippuden: Ultimate Ninja Storm 4, I’m diving in with my first-ever
-                    fully serious voiceover project. Every line, every scene, and every battle will
-                    be brought to life with intense and heartfelt voice acting, capturing the
-                    emotions and epic moments of Naruto’s journey. This game is a masterpiece of
-                    storytelling and action, and I’m here to give it the justice it deserves. Join
-                    me as we step into the ninja world like never before!
-                  </p>
+                <div class="channel-content-body-albums-list-cover-group">
+                  <div class="channel-content-body-albums-list-cover flex-center">
+                    <!-- Previous slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-left-onepiece"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
+                    </div>
+                    <!-- Swiper Container -->
+                    <div
+                      class="swiper channel-content-body-albums-list-cover-img flex-center"
+                      id="channel-content-body-albums-list-cover-img-onepiece"
+                    >
+                      <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Onepiece/Ep.1.png"
+                            alt="Episode 1"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Onepiece/Ep.2.png"
+                            alt="Episode 2"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Onepiece/Ep.3.png"
+                            alt="Episode 3"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Onepiece/Ep.4.png"
+                            alt="Episode 4"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Onepiece/Ep.5.png"
+                            alt="Episode 5"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Onepiece/Ep.6.png"
+                            alt="Episode 6"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <!-- Next slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-right-onepiece"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
+                    </div>
+                  </div>
                 </div>
               </div>
-              <a
-                href="https://www.youtube.com/watch?v=Ls4NJDmr3y8&list=PLKT06iNUSU-tFp98USjrhiBLKj2lC7xwF"
-                target="_blank"
-              >
+
+              <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
+                <div class="channel-content-body-albums-list-line"></div>
+                <div class="channel-content-body-albums-list-title-group flex">
+                  <div class="channel-content-body-box-details-titlegame">
+                    <p class="font-urbanist bold font-size-40">Dragon Ball Z: Kakarot</p>
+                    <p class="font-urbanist bold font-size-32 text-orange">
+                      The Largest Episode Series
+                    </p>
+                  </div>
+                  <div class="channel-content-body-box-details-title-descriptiongame">
+                    <p class="font-urbanist semi-bold font-size-14 text-gray">
+                      In Dragon Ball Z: Kakarot, get ready to relive the legendary journey of Goku
+                      and his friends in a way you've never experienced before! I'll be bringing the
+                      story to life with live voice acting, staying true to the epic moments and
+                      emotional twists that make Dragon Ball Z unforgettable. And when it’s time for
+                      battle, I’ll spice things up with some humor to keep the fights entertaining
+                      and fresh. Let’s power up and dive into this Saiyan adventure together!
+                    </p>
+                  </div>
+                </div>
+                <div class="channel-content-body-albums-list-cover-group">
+                  <div class="channel-content-body-albums-list-cover flex-center">
+                    <!-- Previous slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-left-dragonball"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_left.svg" alt="Arrow Left" />
+                    </div>
+                    <!-- Swiper Container -->
+                    <div
+                      class="swiper channel-content-body-albums-list-cover-img flex-center"
+                      id="channel-content-body-albums-list-cover-img-dragonball"
+                    >
+                      <div class="swiper-wrapper channel-content-body-albums-list-cover-wrapper">
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.1.png"
+                            alt="Episode 1"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.2.png"
+                            alt="Episode 2"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.3.png"
+                            alt="Episode 3"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.4.png"
+                            alt="Episode 4"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.5.png"
+                            alt="Episode 5"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.6.png"
+                            alt="Episode 6"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.7.png"
+                            alt="Episode 7"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.8.png"
+                            alt="Episode 8"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.9.png"
+                            alt="Episode 9"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.10.png"
+                            alt="Episode 10"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.11.png"
+                            alt="Episode 11"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.12.png"
+                            alt="Episode 12"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.13.png"
+                            alt="Episode 13"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.14.png"
+                            alt="Episode 14"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.15.png"
+                            alt="Episode 15"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.16.png"
+                            alt="Episode 16"
+                          />
+                        </div>
+                        <div class="swiper-slide channel-content-body-albums-list-cover-slide">
+                          <img
+                            src="./assets/seventh-section/albums/Dragonball/Ep.17.png"
+                            alt="Episode 17"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <!-- Next slide button -->
+                    <div
+                      class="channel-content-body-albums-list-cover-icon pointer"
+                      id="arrow-right-dragonball"
+                    >
+                      <img src="./assets/seventh-section/Icons/Arrow_right.svg" alt="Arrow Right" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="channel-content-body-albums-category-box flex-center" data-aos="fade-up">
+                <div class="channel-content-body-albums-list-line"></div>
+                <div class="channel-content-body-albums-list-title-group flex">
+                  <div class="channel-content-body-box-details-titlegame">
+                    <p class="font-urbanist bold font-size-40">
+                      <a
+                        href="https://www.youtube.com/watch?v=Ls4NJDmr3y8&list=PLKT06iNUSU-tFp98USjrhiBLKj2lC7xwF"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >NARUTO: Ultimate Ninja STORM 4</a
+                      >
+                    </p>
+                    <p class="font-urbanist bold font-size-32 text-orange">The First Series</p>
+                  </div>
+                  <div class="channel-content-body-box-details-title-descriptiongame">
+                    <p class="font-urbanist semi-bold font-size-14 text-gray">
+                      In Naruto Shippuden: Ultimate Ninja Storm 4, I’m diving in with my first-ever
+                      fully serious voiceover project. Every line, every scene, and every battle
+                      will be brought to life with intense and heartfelt voice acting, capturing the
+                      emotions and epic moments of Naruto’s journey. This game is a masterpiece of
+                      storytelling and action, and I’m here to give it the justice it deserves. Join
+                      me as we step into the ninja world like never before!
+                    </p>
+                  </div>
+                </div>
                 <div class="channel-content-body-albums-list-cover-group">
                   <div class="channel-content-body-albums-list-cover flex-center">
                     <!-- Previous slide button -->
@@ -682,15 +704,30 @@
                     </div>
                   </div>
                 </div>
-              </a>
-
-              <div class="channel-content-body-albums-list-line2"></div>
+                <div class="channel-content-body-albums-list-line2"></div>
+              </div>
             </div>
           </div>
         </div>
       </div>
+      <section
+        id="channel-panel-tiktok"
+        class="channel-platform-panel channel-tiktok-panel"
+        role="tabpanel"
+        aria-labelledby="channel-tab-tiktok"
+        tabindex="0"
+        hidden
+      >
+        <div class="channel-gallery-heading">
+          <h3 data-channel-gallery-title>Short-form stories</h3>
+          <span data-channel-gallery-category>Voice acting &amp; gaming</span>
+        </div>
+        <div class="channel-cover-gallery" data-channel-gallery></div>
+        <p class="channel-gallery-empty" data-channel-empty>No covers yet.</p>
+        <div data-channel-gallery-sections></div>
+      </section>
       <div class="channel-content-end">
-        <div class="channel-content-end-text flex-center" data-aos="fade-up">
+        <div class="channel-content-end-text flex-center">
           <p class="font-royale regular font-size-32">Thank you for Watching</p>
         </div>
       </div>

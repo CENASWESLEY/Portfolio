@@ -1,8 +1,14 @@
 const transitionDuration = 500;
 let professionalExperienceAccordionBound = false;
 
+/**
+ * Collapse newly loaded panels without resetting panels already in use.
+ * @param {string} selector - Accordion panel selector.
+ * @returns {void}
+ */
 const prepareAccordionPanels = (selector) => {
   document.querySelectorAll(selector).forEach((panel) => {
+    if (panel.dataset.open !== undefined) return;
     panel.style.maxHeight = "0";
     panel.style.overflow = "hidden";
     panel.style.opacity = "0";
@@ -10,6 +16,11 @@ const prepareAccordionPanels = (selector) => {
   });
 };
 
+/**
+ * Recalculate an opening panel after images load, then allow natural height.
+ * @param {HTMLElement|null} content - Accordion panel.
+ * @returns {void}
+ */
 const updateOpenPanelHeight = (content) => {
   if (content?.dataset.open !== "true") return;
 
@@ -19,6 +30,15 @@ const updateOpenPanelHeight = (content) => {
   }, transitionDuration);
 };
 
+/**
+ * Animate a project panel and synchronize its plus/minus image.
+ * @param {Object} options - Panel controls.
+ * @param {HTMLElement|null} options.content - Content to expand or collapse.
+ * @param {HTMLImageElement|null} options.iconImage - Toggle icon.
+ * @param {string} options.plusIcon - Collapsed icon URL.
+ * @param {string} options.minusIcon - Expanded icon URL.
+ * @returns {void}
+ */
 const togglePanel = ({ content, iconImage, plusIcon, minusIcon }) => {
   if (!content || !iconImage) return;
 
@@ -59,6 +79,10 @@ const togglePanel = ({ content, iconImage, plusIcon, minusIcon }) => {
   }, transitionDuration);
 };
 
+/**
+ * Delegate company project toggles once and prepare newly inserted panels.
+ * @returns {void}
+ */
 export const initProfessionalExperienceAccordions = () => {
   if (!professionalExperienceAccordionBound) {
     document.addEventListener("click", (event) => {
@@ -91,6 +115,10 @@ export const initProfessionalExperienceAccordions = () => {
   prepareAccordionPanels(".professional-experience-content-body-submain");
 };
 
+/**
+ * Connect creative portfolio toggles to their matching gallery panels.
+ * @returns {void}
+ */
 export const initCreativePortfolioAccordions = () => {
   const projectIds = ["graphic", "web", "mobile", "presentation", "3d", "painting"];
 

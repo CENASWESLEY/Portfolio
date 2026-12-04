@@ -1,5 +1,14 @@
 import { getElement, getElements } from "../utils/dom.js";
 
+/**
+ * Apply the existing hero fade at its scroll thresholds.
+ * @param {Object} options - Fade configuration.
+ * @param {Element|null} options.element - Element to animate if present.
+ * @param {number} options.triggerPoint - Scroll offset that starts the fade.
+ * @param {number} options.resetPoint - Scroll offset below which to restore visibility.
+ * @param {string} options.transform - CSS transform while hidden.
+ * @returns {void}
+ */
 const fadeOnScroll = ({ element, triggerPoint, resetPoint, transform }) => {
   if (!element) return;
 
@@ -17,6 +26,10 @@ const fadeOnScroll = ({ element, triggerPoint, resetPoint, transform }) => {
   });
 };
 
+/**
+ * Bind the hero title, social links, and portrait scroll effects.
+ * @returns {void}
+ */
 export const initHeroScrollEffects = () => {
   fadeOnScroll({
     element: getElement(".hero-body-title-one"),
@@ -57,6 +70,10 @@ export const initHeroScrollEffects = () => {
   });
 };
 
+/**
+ * Duplicate decorative social logos unless the visitor prefers reduced motion.
+ * @returns {void}
+ */
 export const initSocialLogoMarquee = () => {
   const scrollers = getElements(".hero-body-bottom-logo-social");
   const shouldReduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

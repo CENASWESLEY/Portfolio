@@ -28,6 +28,10 @@ const portfolioProjects = [
   },
 ];
 
+/**
+ * Initialize creative galleries and synchronize thumbnails with their main image.
+ * @returns {void}
+ */
 export const initPortfolioGallery = () => {
   portfolioProjects.forEach((project) => {
     createGallerySwiper({

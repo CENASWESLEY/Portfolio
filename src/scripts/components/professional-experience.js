@@ -5,6 +5,11 @@ const transitionDuration = 500;
 const plusIcon = "./assets/third-section/Icons/Plus.svg";
 const minusIcon = "./assets/third-section/Icons/Minus.svg";
 
+/**
+ * Build a company toggle header from repository-owned metadata.
+ * @param {import("../data/professional-experience.data.js").ExperienceCompany} company - Company metadata.
+ * @returns {string} Trusted header HTML.
+ */
 const createCompanyHeader = (company) => `
   <header class="professional-experience-company-divider" style="--company-accent: ${company.accentColor}">
     <div class="professional-experience-company-divider-card">
@@ -38,6 +43,11 @@ const createCompanyHeader = (company) => `
   </header>
   `;
 
+/**
+ * Size an opening company panel, then let it grow naturally.
+ * @param {HTMLElement} content - Expanded company panel.
+ * @returns {void}
+ */
 const setPanelHeight = (content) => {
   content.style.maxHeight = `${content.scrollHeight}px`;
   window.setTimeout(() => {
@@ -45,6 +55,13 @@ const setPanelHeight = (content) => {
   }, transitionDuration);
 };
 
+/**
+ * Toggle the company details and synchronize button accessibility state.
+ * @param {Object} options - Company panel controls.
+ * @param {HTMLButtonElement} options.button - Company toggle.
+ * @param {HTMLElement} options.content - Company details panel.
+ * @returns {void}
+ */
 const toggleCompanyDetails = ({ button, content }) => {
   const icon = button.querySelector("img");
   const isClosed = content.dataset.open !== "true";
@@ -86,11 +103,23 @@ const toggleCompanyDetails = ({ button, content }) => {
   }, transitionDuration);
 };
 
-export const initProfessionalExperience = ({ onCompanyLoaded } = {}) => {
+/**
+ * Load company profiles in their configured display order.
+ * @param {Object} [options={}] - Integration callbacks.
+ * @param {(company: import("../data/professional-experience.data.js").ExperienceCompany) => void} [options.onCompanyLoaded] - Prepare behavior for the inserted company.
+ * @returns {Promise<void>} Resolves when every company profile is ready.
+ * @throws {Error} When a company partial cannot be fetched.
+ */
+export const initProfessionalExperience = async ({ onCompanyLoaded } = {}) => {
   const companyFlow = getElement("[data-company-flow]");
 
   if (!companyFlow) return;
 
+  /**
+   * Insert one trusted company partial and bind its toggle.
+   * @param {import("../data/professional-experience.data.js").ExperienceCompany} company - Company metadata.
+   * @returns {Promise<void>} Resolves once the profile is inserted.
+   */
   const loadCompany = async (company) => {
     const response = await window.fetch(company.source);
     if (!response.ok) throw new Error(`Unable to load company profile: ${company.source}`);
@@ -117,15 +146,13 @@ export const initProfessionalExperience = ({ onCompanyLoaded } = {}) => {
     button?.addEventListener("click", () => toggleCompanyDetails({ button, content }));
 
     onCompanyLoaded?.(company);
+    window.AOS?.refreshHard();
   };
 
   companyFlow.innerHTML = "";
 
-  const loadCompanies = async () => {
-    for (const company of professionalExperienceCompanies) {
-      await loadCompany(company);
-    }
-  };
-
-  loadCompanies();
+  // Sequential insertion preserves the configured timeline order and limits layout changes.
+  for (const company of professionalExperienceCompanies) {
+    await loadCompany(company);
+  }
 };

@@ -1,3 +1,7 @@
+/**
+ * Configure the optional scroll-animation library after sections are loaded.
+ * @returns {void}
+ */
 export const initAos = () => {
   if (!window.AOS) return;
 

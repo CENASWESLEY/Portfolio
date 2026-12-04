@@ -1,0 +1,250 @@
+/* Preserve the original card surfaces while assigning explicit profile grid areas. */
+.about.about-profile {
+  width: min(1920px, 100%);
+}
+
+.about-profile .about-content {
+  width: min(1640px, calc(100% - 4rem));
+}
+
+.about-profile .about-content-body {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    "portrait biography education"
+    "personal experience spare"
+    "awards channels certificates";
+  align-items: stretch;
+  justify-items: stretch;
+  gap: 1.5rem;
+}
+
+.about-profile .about-content-body > * {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-profile .about-content-body-show {
+  grid-area: portrait;
+}
+
+.about-profile .about-content-body-details {
+  grid-area: biography;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+}
+
+.about-profile .about-content-body-details > * {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.about-profile .about-profile-education {
+  grid-area: education;
+  grid-template-rows: auto minmax(0, 1fr);
+  align-content: stretch;
+}
+
+.about-profile .about-profile-education .about-content-body-show2-box-experience {
+  height: 100%;
+}
+
+.about-profile .about-profile-spare {
+  grid-area: spare;
+}
+
+.about-profile .about-profile-personal {
+  grid-area: personal;
+}
+
+.about-profile .about-profile-channels {
+  grid-area: channels;
+}
+
+.about-profile .about-profile-certificates {
+  grid-area: certificates;
+}
+
+.about-profile .about-profile-experience {
+  grid-area: experience;
+}
+
+.about-profile .about-profile-awards {
+  grid-area: awards;
+}
+
+.about-profile .about-content-body-show2-box,
+.about-profile .about-content-body-show2-box-experience2 {
+  height: 100%;
+}
+
+.about-profile .about-content-body-show-box,
+.about-profile .about-content-body-details1,
+.about-profile .about-content-body-education,
+.about-profile .about-content-body-show2-box-experience,
+.about-profile .about-content-body-show2-box-experience2 {
+  width: 100%;
+  height: auto;
+  min-width: 0;
+}
+
+.about-profile .about-content-body-show-box {
+  height: 100%;
+  min-height: 640px;
+}
+
+.about-profile .about-content-body-show2-box .about-content-body-show2-box-experience2 {
+  height: 100%;
+}
+
+.about-profile .about-content-body-details1,
+.about-profile .about-content-body-education,
+.about-profile .about-content-body-show2-box-experience,
+.about-profile .about-content-body-show2-box-experience2 {
+  padding: 1.5rem;
+}
+
+.about-profile .about-content-body-details-description {
+  width: 100%;
+}
+
+.about-profile .about-content-body-details-description-text {
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.about-profile .about-content-body-details-description-text + p {
+  margin-top: 1rem;
+}
+
+.about-profile .about-content-body-details2 {
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.about-profile .about-content-body-divide2 {
+  width: 100%;
+}
+
+.about-profile .about-content-body-divide-left,
+.about-profile .about-content-body-divide-right {
+  width: auto;
+  flex: 1;
+}
+
+.about-profile .about-content-body-education-details-grouplist,
+.about-profile .about-content-body-show2-box-experience-timeline,
+.about-profile .about-content-body-show2-box-experience-timeline2 {
+  width: min(360px, 100%);
+  margin-inline: auto;
+  grid-template-columns: minmax(80px, 0.7fr) minmax(0, 1.3fr);
+  gap: 1rem;
+}
+
+.about-profile .about-content-body-education-details-grouplist-left,
+.about-profile .about-content-body-show2-box-experience-timeline-left {
+  padding-left: 0;
+}
+
+.about-profile .about-content-body-show2-box-experience-timeline-period2 {
+  width: auto;
+}
+
+.about-profile-channels .about-content-body-show2-box-experience-timeline-period2 {
+  display: block;
+  text-align: start;
+}
+
+.about-profile :is(p, a) {
+  overflow-wrap: anywhere;
+}
+
+.about-profile-experience-entry {
+  display: grid;
+  width: min(360px, 100%);
+  margin-inline: auto;
+  grid-template-columns: minmax(80px, 0.7fr) minmax(0, 1.3fr);
+  gap: 1rem;
+  padding-block: 1.5rem;
+}
+
+.about-profile-experience-entry .about-content-body-show2-box-experience-timeline-name p,
+.about-profile-award-entry > div p {
+  font-family: "Outfit", serif;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.about-profile-award-entry {
+  display: grid;
+  width: min(360px, 100%);
+  margin-inline: auto;
+  grid-template-columns: minmax(80px, 0.7fr) minmax(0, 1.3fr);
+  gap: 1rem;
+  padding-block: 1rem;
+  line-height: 1.6;
+}
+
+.about-profile-skill-entry {
+  display: grid;
+  width: min(360px, 100%);
+  grid-template-columns: minmax(80px, 0.7fr) minmax(0, 1.3fr);
+  gap: 1rem;
+  margin: 1.25rem auto;
+  line-height: 1.6;
+}
+
+@media (max-width: 1099px) {
+  .about-profile .about-content-body {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "portrait biography"
+      "education personal"
+      "experience spare"
+      "awards channels"
+      "certificates certificates";
+  }
+
+  .about-profile .about-content-body-show-box {
+    min-height: 480px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-profile .about-content {
+    width: calc(100% - 2rem);
+  }
+
+  .about-profile .about-content-body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "portrait"
+      "biography"
+      "education"
+      "personal"
+      "experience"
+      "spare"
+      "awards"
+      "channels"
+      "certificates";
+    gap: 1rem;
+  }
+
+  .about-profile .about-content-body-show-box {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .about-profile .about-content-body-details-title p {
+    font-size: 1.5rem;
+    letter-spacing: 0;
+  }
+
+  .about-profile .about-content-body-details-title p:nth-child(2) {
+    font-size: 1.2rem;
+  }
+}
